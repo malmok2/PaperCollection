@@ -1,20 +1,20 @@
 {
-  "run_date": "2026-12-21",
-  "period_start": "2026-12-14",
-  "period_end": "2026-12-20",
-  "started_at": "2026-12-21T09:55:35+09:00",
+  "run_date": "2026-12-28",
+  "period_start": "2026-12-21",
+  "period_end": "2026-12-27",
+  "started_at": "2026-12-28T10:56:52+09:00",
   "status": "success",
-  "article_count": 55,
-  "previous_count": 64,
-  "total_papers": 1293,
-  "total_runs": 18,
+  "article_count": 70,
+  "previous_count": 55,
+  "total_papers": 1363,
+  "total_runs": 19,
   "integrity": "ok",
   "email": "skipped: SMTP_USER/SMTP_PASSWORD not configured",
   "recipients": [
     "hysms@hanyang.ac.kr"
   ],
   "dashboard_url": "https://malmok2.github.io/PaperCollection/",
-  "email_path": "outputs/email-2026-12-21.html",
+  "email_path": "outputs/email-2026-12-28.html",
   "excel_path": "outputs/nuclear-literature-database.xlsx",
-  "finished_at": "2026-12-21T09:58:16+09:00"
+  "finished_at": "2026-12-28T11:03:14+09:00"
 }
